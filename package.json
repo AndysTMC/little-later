@@ -41,14 +41,14 @@
 		"dexie-react-hooks": "^4.4.0",
 		"framer-motion": "^14.14.0",
 		"little-shared": "workspace:*",
-		"openai": "^7.60.0",
+		"openai": "^7.64.0",
 		"react": "^19.0.0",
 		"react-dom": "^19.0.0",
 		"react-markdown": "^10.1.0",
-		"react-router": "^8.5.2",
+		"react-router": "^8.5.3",
 		"remark-breaks": "^4.0.0",
 		"remark-gfm": "^4.0.1",
-		"tailwind-merge": "^3.3.1"
+		"tailwind-merge": "^3.7.1"
 	},
 	"devDependencies": {
 		"@crxjs/vite-plugin": "^3.0.0",
@@ -56,25 +56,25 @@
 		"@js-temporal/polyfill": "^0.5.1",
 		"@playwright/test": "^1.65.1",
 		"@tailwindcss/vite": "^4.3.5",
-		"@types/chrome": "^0.3.6",
+		"@types/chrome": "^0.3.8",
 		"@types/node": "^25",
-		"@types/react": "^19.2.0",
+		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.2.0",
 		"@vitejs/plugin-react-swc": "^4.3.3",
 		"eslint": "^10.15.0",
 		"eslint-plugin-react-hooks": "^7",
 		"eslint-plugin-react-refresh": "^0.5",
 		"fake-indexeddb": "^6.2.8",
-		"fast-check": "^4.10.3",
+		"fast-check": "^4.11.0",
 		"globals": "^17.14.0",
 		"jsdom": "^31.0.1",
 		"prettier": "^3.10.1",
 		"prettier-plugin-tailwindcss": "^0.8.1",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^5.6.2",
-		"typescript-eslint": "^8.73.0",
+		"typescript-eslint": "^8.74.0",
 		"vite": "^8.3.8",
-		"vitest": "^5.1.1"
+		"vitest": "^5.1.2"
 	},
 	"prettier": {
 		"plugins": [
